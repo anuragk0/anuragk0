@@ -77,7 +77,6 @@ LeetCode ~1660 | CodeChef ~1640 | Codeforces ~1199
 
 ### 📫 Connect With Me
 📩 **anuragk0819@gmail.com**  
-🔗 https://linkedin.com/in/anuragk0  
 💻 https://github.com/anuragk0  
 🧩 https://leetcode.com/anuragk0  
 
