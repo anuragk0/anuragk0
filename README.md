@@ -5,9 +5,6 @@
   <a href="https://github.com/anuragk0">
     <img src="https://skillicons.dev/icons?i=github" height="28"/>
   </a> •
-  <a href="https://linkedin.com/in/anuragk0">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="28"/>
-  </a> •
   <a href="mailto:anuragk0819@gmail.com">
     <img src="https://img.shields.io/badge/Email-8A2BE2?style=for-the-badge" height="28"/>
   </a>
