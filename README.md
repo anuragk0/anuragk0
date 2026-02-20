@@ -21,7 +21,7 @@ Lately, I’ve been diving into backend systems, real-time features, and clean A
 
 ### 🔧 Tech I Use
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,js,ts,python,html,css" /><br/>
+  <img src="https://skillicons.dev/icons?i=go,cpp,js,ts,python,html,css" /><br/>
   <img src="https://skillicons.dev/icons?i=react,nextjs,redux,nodejs,express,prisma,postgres,mongodb,redis" /><br/>
   <img src="https://skillicons.dev/icons?i=git,docker,aws,postman" />
 </p>
